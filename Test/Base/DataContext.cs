@@ -48,7 +48,7 @@ namespace Test.Base
 
             modelBuilder.Entity<Instructor>()
                 .HasOne(I => I.DepartNav)
-                .WithMany(D => D.InstructorNav)
+                .WithMany(D => D.InstructorNav02)
                 .HasForeignKey(I => I.Id)
                 .OnDelete(DeleteBehavior.Restrict);
 
